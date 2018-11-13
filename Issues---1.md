@@ -50,4 +50,4 @@ const controls = new THREE.OrbitControls(camera, this.state.domE);
 
 ## Done!
 
-#### All your <inputs/> should be working properly now!
+#### All your `< inputs />` should be working properly now!
